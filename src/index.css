@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.show {
+  animation: showAnimation 1s ease-in;
+}
+
+@keyframes showAnimation {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
