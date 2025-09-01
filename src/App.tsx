@@ -4,7 +4,7 @@ const data = new Array(5).fill(0);
 const App = () => {
   return (
     <div className="w-screen">
-      <Carousel itemsPerSlide={1}>
+      <Carousel itemsPerSlide={3}>
         {data?.map((_, index) => {
           return (
             <div
